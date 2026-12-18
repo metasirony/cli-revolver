@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+config.yaml
+*.key
+*.bak
+state.json
+SUBSCRIPTIONS.md
+.env
+.env.*

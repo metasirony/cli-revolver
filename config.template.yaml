@@ -1,0 +1,19 @@
+config-version: 8
+server:
+  host: '127.0.0.1'
+  port: 8317
+access:
+  api-keys:
+    - 'REPLACE_WITH_LOCAL_API_KEY'
+oauth:
+  auth-dir: '~/.cli-proxy-api'
+routing:
+  force-model-prefix: true
+management:
+  allow-remote: false
+  secret-key: 'REPLACE_WITH_LOCAL_MANAGEMENT_KEY'
+  disable-control-panel: false
+observability:
+  logs:
+    debug: false
+    logging-to-file: true

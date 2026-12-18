@@ -1,0 +1,16 @@
+[Unit]
+Description=CLIProxyAPI local proxy
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=__CONFIG_DIR__
+ExecStart=__CLIPROXY_BIN__ -config __CONFIG_YAML__
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

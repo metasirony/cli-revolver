@@ -1,0 +1,36 @@
+{
+  "repo": "router-for-me/CLIProxyAPI",
+  "version": "8.1.23",
+  "assets": {
+    "Linux:amd64": {
+      "archive": "CLIProxyAPI_8.1.23_linux_amd64.tar.gz",
+      "archive_sha256": "29bf9f8e78220c627e3bb04e7a9cded00daa0286e7cbdd6fb590abbd1d01ebb2",
+      "binary": "cli-proxy-api"
+    },
+    "Linux:arm64": {
+      "archive": "CLIProxyAPI_8.1.23_linux_aarch64.tar.gz",
+      "archive_sha256": "69595e2bd2d9f96bf97ab0c62f6c17030df1ed39f249d7930212845561a8a2d8",
+      "binary": "cli-proxy-api"
+    },
+    "Darwin:amd64": {
+      "archive": "CLIProxyAPI_8.1.23_darwin_amd64.tar.gz",
+      "archive_sha256": "9dfebec66113bc611c247cf805aef5d5c62194475e16c016c83cf25cc2a17d2f",
+      "binary": "cli-proxy-api"
+    },
+    "Darwin:arm64": {
+      "archive": "CLIProxyAPI_8.1.23_darwin_aarch64.tar.gz",
+      "archive_sha256": "f519c572bfaa06244e9ce9c2146255e6b628bd5f034138d8c983b2eb4b610619",
+      "binary": "cli-proxy-api"
+    },
+    "Windows:amd64": {
+      "archive": "CLIProxyAPI_8.1.23_windows_amd64.zip",
+      "archive_sha256": "7c8a392659ae2a7a68cc7a3ebee3c7f839710d5cb33c5c5312a783e551b999cf",
+      "binary": "cli-proxy-api.exe"
+    },
+    "Windows:arm64": {
+      "archive": "CLIProxyAPI_8.1.23_windows_aarch64.zip",
+      "archive_sha256": "aad2ed2b1077837474e559e04814dba407f5eaa1f80773fc1819ec1413eef839",
+      "binary": "cli-proxy-api.exe"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cli-revolver",
+  "version": "0.1.0",
+  "description": "Local multi-subscription Codex router built on top of CLIProxyAPI",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/revolver.test.mjs"
+  }
+}
