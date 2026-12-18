@@ -18,9 +18,6 @@ def resolve_api_key() -> str:
     key_file = cfg_dir / "api-key"
     if key_file.is_file():
         return key_file.read_text(encoding="utf-8").strip()
-    legacy = Path.home() / ".codex-t3" / "cliproxy" / "auth.json"
-    if legacy.is_file():
-        return json.loads(legacy.read_text(encoding="utf-8"))["OPENAI_API_KEY"]
     raise SystemExit("API key not found. Set REVOLVER_API_KEY or run cli-revolver.py install.")
 
 

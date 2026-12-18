@@ -67,21 +67,10 @@ export function loadConfig(env = process.env, home = homedir()) {
     ? parseCliproxyYaml(fs.readFileSync(configYamlPath, 'utf8'))
     : { apiKey: null, managementKey: null };
 
-  let legacyKey = null;
-  const legacyAuth = path.join(home, '.codex-t3', 'cliproxy', 'auth.json');
-  if (fs.existsSync(legacyAuth)) {
-    try {
-      legacyKey = JSON.parse(fs.readFileSync(legacyAuth, 'utf8')).OPENAI_API_KEY || null;
-    } catch {
-      /* ignore malformed legacy file */
-    }
-  }
-
   const apiKey =
     env.REVOLVER_API_KEY ||
     readTrimmed(path.join(configDir, 'api-key')) ||
-    yaml.apiKey ||
-    legacyKey;
+    yaml.apiKey;
 
   const managementKey =
     env.CLIPROXY_MANAGEMENT_KEY ||

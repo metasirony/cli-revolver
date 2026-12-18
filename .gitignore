@@ -3,9 +3,13 @@ __pycache__/
 *.pyc
 .DS_Store
 config.yaml
+api-key
+management-key
 *.key
 *.bak
+*.log
+logs/
 state.json
-SUBSCRIPTIONS.md
+state.json.tmp
 .env
 .env.*
